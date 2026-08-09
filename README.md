@@ -4,6 +4,7 @@ PrepPulse is a modern **AI-powered learning roadmap platform** built for student
 
 It combines structured learning roadmaps with Gemini-powered features that personalize studying based on the learner's progress and quiz performance.
 
+🌐 **Live Demo:** https://preppulse7.netlify.app/
 ---
 
 ## ✨ Features
